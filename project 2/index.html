@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6e6e6;
+        }
+
+        .container {
+            width: 700px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px 30px;
+            border: 1px solid #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 8px;
+            vertical-align: top;
+        }
+
+        .label {
+            width: 180px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea,
+        select {
+            width: 95%;
+            padding: 5px;
+            border: 1px solid #999;
+        }
+
+        textarea {
+            height: 60px;
+        }
+
+        .small-input {
+            width: 60px;
+        }
+
+        .hobbies input {
+            width: auto;
+        }
+
+        .qualification-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .qualification-table th,
+        .qualification-table td {
+            border: 1px solid #999;
+            padding: 5px;
+            text-align: center;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .buttons input {
+            padding: 6px 15px;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>STUDENT REGISTRATION FORM</h2>
+
+<form action="connect.php" method="POST">
+
+<table>
+
+<tr>
+    <td class="label">FIRST NAME</td>
+    <td><input type="text" name="first_name"></td>
+</tr>
+
+<tr>
+    <td class="label">LAST NAME</td>
+    <td><input type="text" name="last_name"></td>
+</tr>
+
+<tr>
+    <td class="label">DATE OF BIRTH</td>
+    <td>
+        <select name="day">
+            <option>Day</option>
+            <script>
+                for(let i=1;i<=31;i++){
+                    document.write(`<option>${i}</option>`);
+                }
+            </script>
+        </select>
+
+        <select name="month">
+            <option>Month</option>
+            <script>
+                for(let i=1;i<=12;i++){
+                    document.write(`<option>${i}</option>`);
+                }
+            </script>
+        </select>
+
+        <select name="year">
+            <option>Year</option>
+            <script>
+                for(let i=1980;i<=2025;i++){
+                    document.write(`<option>${i}</option>`);
+                }
+            </script>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td class="label">EMAIL ID</td>
+    <td><input type="email" name="email"></td>
+</tr>
+
+<tr>
+    <td class="label">MOBILE NUMBER</td>
+    <td><input type="text" name="mobile"></td>
+</tr>
+
+<tr>
+    <td class="label">GENDER</td>
+    <td>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+    </td>
+</tr>
+
+<tr>
+    <td class="label">ADDRESS</td>
+    <td><textarea name="address"></textarea></td>
+</tr>
+
+<tr>
+    <td class="label">CITY</td>
+    <td><input type="text" name="city"></td>
+</tr>
+
+<tr>
+    <td class="label">PIN CODE</td>
+    <td><input type="text" name="pin_code"></td>
+</tr>
+
+<tr>
+    <td class="label">STATE</td>
+    <td><input type="text" name="state"></td>
+</tr>
+
+<tr>
+    <td class="label">COUNTRY</td>
+    <td>
+        <select name="country">
+            <option>India</option>
+            <option>Rwanda</option>
+            <option>Kenya</option>
+            <option>Uganda</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td class="label">HOBBIES</td>
+    <td class="hobbies">
+        Drawing <input type="checkbox" name="hobbies[]" value="Drawing">
+        Singing <input type="checkbox" name="hobbies[]" value="Singing">
+        Dancing <input type="checkbox" name="hobbies[]" value="Dancing">
+        Sketching <input type="checkbox" name="hobbies[]" value="Sketching">
+        <br>Others <input type="text" name="other_hobby" style="width:150px;">
+    </td>
+</tr>
+
+<tr>
+    <td class="label">QUALIFICATION</td>
+    <td>
+        <table class="qualification-table">
+            <tr>
+                <th>Sl.No</th>
+                <th>Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Class X</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Class XII</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Masters</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+        </table>
+    </td>
+</tr>
+
+<tr>
+    <td class="label">COURSES APPLIED FOR</td>
+    <td>
+        BCA <input type="radio" name="course" value="BCA">
+        B.Com <input type="radio" name="course" value="BCom">
+        B.Sc <input type="radio" name="course" value="BSc">
+        B.A <input type="radio" name="course" value="BA">
+    </td>
+</tr>
+
+</table>
+
+<div class="buttons">
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>

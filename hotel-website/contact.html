@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palm Hotel | Contact Us – We're Here for You</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-hotel"></i>
+                    Palm <span>Hotel</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="menu.html"><i class="fas fa-utensils"></i> Menu</a></li>
+                    <li><a href="order.html"><i class="fas fa-shopping-cart"></i> Order</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                    <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero" style="background-image: url('assets/images/contact-hero.jpg');">
+        <div class="page-hero-overlay"></div>
+        <div class="container page-hero-content">
+            <div class="page-hero-text">
+                <div class="page-hero-badge">
+                    <i class="fas fa-heart"></i> We'd Love to Hear From You
+                </div>
+                <h1>Contact Palm Hotel</h1>
+                <p>Your comfort is our priority – reach out anytime, we're always ready to assist.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Information Column -->
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Visit Us in Kimironko</h3>
+                        <p>KG 541 St, Kimironko</p>
+                        <p>Kigali, Rwanda</p>
+                        <p><i class="fas fa-location-dot"></i> Near Kimironko Market</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>Call or WhatsApp</h3>
+                        <p>+250 788 123 456</p>
+                        <p>+250 788 789 012 (Reservations)</p>
+                        <p><small>Available 24/7 for urgent needs</small></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Us</h3>
+                        <p>hello@palmhotel.rw</p>
+                        <p>reservations@palmhotel.rw</p>
+                        <p><small>We reply within 2 hours</small></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Opening Hours</h3>
+                        <p>Monday - Sunday: 6:30 AM - 11:30 PM</p>
+                        <p>Breakfast: 6:30-10 AM | Lunch: 12-3:30 PM</p>
+                        <p>Dinner: 6-10:30 PM | Bar: 4 PM - Midnight</p>
+                    </div>
+
+                    <div class="social-section">
+                        <h4>Follow Our Journey</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                        <p class="social-note"><i class="fas fa-smile"></i> Tag us with #PalmHotelKigali</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form Column -->
+                <div class="contact-form-container">
+                    <div class="form-header">
+                        <i class="fas fa-paper-plane"></i>
+                        <h2>Send Us a Message</h2>
+                        <p>Your feedback and inquiries make us better. We promise to get back to you swiftly.</p>
+                    </div>
+                    
+                    <form id="contactForm" onsubmit="return handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Full Name <span class="required">*</span></label>
+                            <input type="text" id="contact-name" required placeholder="Your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> Email Address <span class="required">*</span></label>
+                            <input type="email" id="contact-email" required placeholder="your@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-tag"></i> Subject</label>
+                            <select id="contact-subject">
+                                <option value="Reservation">📅 Table / Room Reservation</option>
+                                <option value="Feedback">⭐ Share Your Experience</option>
+                                <option value="Suggestion">💡 Suggestion for Us</option>
+                                <option value="Other">📝 General Inquiry</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-comment"></i> Message <span class="required">*</span></label>
+                            <textarea id="contact-message" required placeholder="Tell us how we can make your day better..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Warm Message
+                        </button>
+                        <p class="form-note"><i class="fas fa-lock"></i> Your information is safe with us.</p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Map Section – Kimironko, Kigali -->
+            <div class="map-section">
+                <div class="map-header">
+                    <i class="fas fa-map"></i>
+                    <h3>Find Us in Kimironko</h3>
+                </div>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.4752934473525!2d30.118260314676158!3d-1.944363436581524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dca76b7a6c7e2b%3A0x2c5b9e8b6f8c4a1d!2sKimironko%2C%20Kigali!5e0!3m2!1sen!2srw!4v1641234567890!5m2!1sen!2srw" 
+                        width="100%" 
+                        height="350" 
+                        style="border:0; border-radius: 24px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="map-note">
+                    <i class="fas fa-car"></i> Coming from the airport? Take the road to Kimironko – we're 15 minutes from Kigali International Airport. Free parking available.
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-hotel"></i> Palm <span>Hotel</span>
+                    </div>
+                    <p>Where every guest is family. Experience genuine Rwandan hospitality.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="menu.html"><i class="fas fa-chevron-right"></i> Menu</a></li>
+                        <li><a href="order.html"><i class="fas fa-chevron-right"></i> Order Online</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info-list">
+                        <li><i class="fas fa-map-marker-alt"></i> KG 541 St, Kimironko, Kigali</li>
+                        <li><i class="fas fa-phone"></i> +250 788 123 456</li>
+                        <li><i class="fas fa-envelope"></i> hello@palmhotel.rw</li>
+                        <li><i class="fas fa-clock"></i> Daily: 6:30 AM - 11:30 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <ul class="hours-list">
+                        <li><i class="fas fa-sun"></i> Breakfast: 6:30 - 10:00</li>
+                        <li><i class="fas fa-cloud-sun"></i> Lunch: 12:00 - 15:30</li>
+                        <li><i class="fas fa-moon"></i> Dinner: 18:00 - 22:30</li>
+                        <li><i class="fas fa-glass-cheers"></i> Bar: 16:00 - 00:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Palm Hotel – Where every guest is family. | <i class="fas fa-utensils"></i> Fine Dining & Heartfelt Care</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('contact-name').value;
+            const email = document.getElementById('contact-email').value;
+            const subject = document.getElementById('contact-subject').value;
+            const message = document.getElementById('contact-message').value;
+            
+            if (!name || !email || !message) {
+                alert('🙏 Please fill in all required fields so we can assist you better.');
+                return false;
+            }
+            
+            // Warm, personalized confirmation message
+            alert(`✨ Message Received! ✨\n\n━━━━━━━━━━━━━━━━━━━━━━\nDear ${name},\n\nThank you for reaching out to Palm Hotel.\n\nSubject: ${subject}\nWe'll reply to: ${email}\n\nYour message:\n"${message.substring(0, 150)}${message.length > 150 ? '...' : ''}"\n\n━━━━━━━━━━━━━━━━━━━━━━\n🌸 Our team will respond within 2 hours.\n\nIn the meantime, feel free to call us directly at +250 788 123 456.\n\nWarmest regards,\nThe Palm Hotel Family\n📍 Kimironko, Kigali`);
+            
+            document.getElementById('contactForm').reset();
+            return false;
+        }
+    </script>
+
+</body>
+</html>

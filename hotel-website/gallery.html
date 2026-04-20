@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palm Hotel | Culinary Gallery – Taste of Rwanda</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-hotel"></i>
+                    Palm <span>Hotel</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="menu.html"><i class="fas fa-utensils"></i> Menu</a></li>
+                    <li><a href="order.html"><i class="fas fa-shopping-cart"></i> Order</a></li>
+                    <li><a href="gallery.html" class="active"><i class="fas fa-images"></i> Gallery</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero" style="background-image: url('assets/images/gallery-hero.jpg');">
+        <div class="page-hero-overlay"></div>
+        <div class="container page-hero-content">
+            <div class="page-hero-text">
+                <div class="page-hero-badge">
+                    <i class="fas fa-images"></i> A Feast for the Senses
+                </div>
+                <h1>Our Rwandan Culinary Gallery</h1>
+                <p>Fresh from Lake Kivu to your plate – authentic flavors, vibrant juices, and warm hospitality</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fish">Lake Fish</button>
+                <button class="filter-btn" data-filter="drink">Cocktails & Spirits</button>
+                <button class="filter-btn" data-filter="juice">Fresh Juices</button>
+                <button class="filter-btn" data-filter="starter">Traditional Starters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="click-hint">
+                <i class="fas fa-mouse-pointer"></i> <strong>Tap any image</strong> to order that dish or drink instantly!
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- 1. Grilled Tilapia (Lake Kivu) -->
+                <div class="gallery-card" data-category="fish">
+                    <a href="order.html" class="gallery-link">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/grilled-tilapia.jpg" alt="Grilled Tilapia from Lake Kivu" onerror="this.src='https://images.unsplash.com/photo-1565552645632-d725f8bfc19e?w=400&h=300&fit=crop'">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Order Now</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="item-icon"><i class="fas fa-fish"></i></div>
+                            <h3>Grilled Tilapia (Lake Kivu)</h3>
+                            <p>Whole fish marinated in lemon, garlic, and local spices, grilled to perfection</p>
+                            <div class="item-price">RWF 12,000</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 2. Sizzling Nile Perch -->
+                <div class="gallery-card" data-category="fish">
+                    <a href="order.html" class="gallery-link">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/nile-perch.jpg" alt="Nile Perch Steak" onerror="this.src='https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?w=400&h=300&fit=crop'">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Order Now</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="item-icon"><i class="fas fa-fish"></i></div>
+                            <h3>Sizzling Nile Perch</h3>
+                            <p>Pan-seared fillet with creamy coconut sauce and fresh herbs</p>
+                            <div class="item-price">RWF 15,000</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 3. Palm Hotel Signature Cocktail (Rwandan Coffee Martini) -->
+                <div class="gallery-card" data-category="drink">
+                    <a href="order.html" class="gallery-link">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/coffee-martini.jpg" alt="Rwandan Coffee Martini" onerror="this.src='https://images.unsplash.com/photo-1551735941-5c2d6af1a4c9?w=400&h=300&fit=crop'">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Order Now</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="item-icon"><i class="fas fa-mug-hot"></i></div>
+                            <h3>Rwandan Coffee Martini</h3>
+                            <p>Vodka, fresh espresso from Gakenke, vanilla syrup, and chocolate dust</p>
+                            <div class="item-price">RWF 8,500</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 4. Tropical Fresh Juice (Passion, Mango, Pineapple) -->
+                <div class="gallery-card" data-category="juice">
+                    <a href="order.html" class="gallery-link">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/tropical-juice.jpg" alt="Tropical Fresh Juice" onerror="this.src='https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&h=300&fit=crop'">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Order Now</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="item-icon"><i class="fas fa-apple-alt"></i></div>
+                            <h3>Exotic Fruit Juice</h3>
+                            <p>Freshly blended passion fruit, mango, and pineapple – no sugar added</p>
+                            <div class="item-price">RWF 4,500</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 5. Brochettes (Goat/Beef) – Traditional Starter -->
+                <div class="gallery-card" data-category="starter">
+                    <a href="order.html" class="gallery-link">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/brochettes.jpg" alt="Rwandan Brochettes" onerror="this.src='https://images.unsplash.com/photo-1625943553852-781c6dd46f0a?w=400&h=300&fit=crop'">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Order Now</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="item-icon"><i class="fas fa-utensils"></i></div>
+                            <h3>Brochettes (Goat/Beef)</h3>
+                            <p>Grilled skewers marinated in ginger, garlic, and African spices</p>
+                            <div class="item-price">RWF 7,000 (5 pcs)</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 6. Akabenz (Crispy Pork Belly) -->
+                <div class="gallery-card" data-category="starter">
+                    <a href="order.html" class="gallery-link">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/akabenz.jpg" alt="Akabenz – Crispy Pork" onerror="this.src='https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400&h=300&fit=crop'">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Order Now</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="item-icon"><i class="fas fa-piggy-bank"></i></div>
+                            <h3>Akabenz (Crispy Pork)</h3>
+                            <p>Deep-fried pork belly with chili-lime dipping sauce</p>
+                            <div class="item-price">RWF 8,000</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 7. Mango & Ginger Juice -->
+                <div class="gallery-card" data-category="juice">
+                    <a href="order.html" class="gallery-link">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/mango-ginger-juice.jpg" alt="Mango Ginger Juice" onerror="this.src='https://images.unsplash.com/photo-1613478223719-2ab802602423?w=400&h=300&fit=crop'">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Order Now</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="item-icon"><i class="fas fa-carrot"></i></div>
+                            <h3>Mango & Ginger Zing</h3>
+                            <p>Sweet mango with a spicy kick of fresh ginger</p>
+                            <div class="item-price">RWF 5,000</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 8. Lake Kivu Fish Samosa -->
+                <div class="gallery-card" data-category="starter">
+                    <a href="order.html" class="gallery-link">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/fish-samosa.jpg" alt="Fish Samosa" onerror="this.src='https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop'">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Order Now</span>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="item-icon"><i class="fas fa-drumstick-bite"></i></div>
+                            <h3>Fish Samosa</h3>
+                            <p>Crispy pastry filled with spiced tilapia and herbs</p>
+                            <div class="item-price">RWF 3,500 (2 pcs)</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="special-note">
+                <p><i class="fas fa-info-circle"></i> <strong>Note:</strong> Click any image to order directly. All dishes are prepared fresh upon order.</p>
+                <p><i class="fas fa-camera"></i> Our menu changes seasonally – ask your server about today's lake catch.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-hotel"></i> Palm <span>Hotel</span>
+                    </div>
+                    <p>Genuine Rwandan hospitality, lake-fresh cuisine, and a warm smile always.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="menu.html"><i class="fas fa-chevron-right"></i> Menu</a></li>
+                        <li><a href="order.html"><i class="fas fa-chevron-right"></i> Order Online</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info-list">
+                        <li><i class="fas fa-map-marker-alt"></i> KG 541 St, Kimironko, Kigali</li>
+                        <li><i class="fas fa-phone"></i> +250 788 123 456</li>
+                        <li><i class="fas fa-envelope"></i> hello@palmhotel.rw</li>
+                        <li><i class="fas fa-clock"></i> Daily: 6:30 AM - 11:30 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <ul class="hours-list">
+                        <li><i class="fas fa-sun"></i> Breakfast: 6:30 - 10:00</li>
+                        <li><i class="fas fa-cloud-sun"></i> Lunch: 12:00 - 15:30</li>
+                        <li><i class="fas fa-moon"></i> Dinner: 18:00 - 22:30</li>
+                        <li><i class="fas fa-glass-cheers"></i> Bar: 16:00 - 00:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Palm Hotel – Where every guest is family. | <i class="fas fa-utensils"></i> Taste of Rwanda</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Filter JavaScript -->
+    <script>
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Web site</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    height: 100vh;
+    overflow: hidden; /* prevents scrolling */
+}
+
+/* Header */
+.header {
+    background-color: #0a2be2;
+    padding: 6px;
+    height: 40px;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    height: calc(100vh - 80px); /* minus header + footer */
+}
+
+/* Sidebar */
+.sidebar {
+    width: 180px;
+    background-color: #f2ef5a;
+    padding: 10px;
+}
+
+.sidebar ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.sidebar li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    background-color: #e6e6e6;
+    padding: 10px;
+}
+
+/* Title */
+.content h2 {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 18px;
+}
+
+/* Image */
+.image-container {
+    margin-left: 40px;
+}
+
+.image-container img {
+    width: 220px; /* reduced size */
+}
+
+/* Text */
+.text {
+    width: 85%;
+    margin-left: 40px;
+    font-size: 14px;
+}
+
+/* Footer */
+.footer {
+    height: 40px;
+    background-color: black;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+    <input type="text" style="width:120px;">
+    <button>Search...</button>
+</div>
+
+<!-- Main -->
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <ul>
+            <li>Home</li>
+            <li>About us</li>
+            <li>Contact us</li>
+            <li>Doc</li>
+        </ul>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <h2>My Web site</h2>
+
+        <div class="image-container">
+            <img src="image.png" alt="Solar Device">
+        </div>
+
+        <div class="text">
+            <p>
+                As the software industry moves into the second decade of the 21st century, software quality is increasingly becoming essential to all businesses and knowledge of software testing is becoming necessary for all software engineers. The course focus on the theoretical concepts of Software Testing with high emphasis on inclusion of the practical context which is equally needed to prepare the learner for the demands of this field in the workplace.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer"></div>
+
+</body>
+</html>
